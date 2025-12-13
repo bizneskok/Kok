@@ -1,8 +1,15 @@
-export default function Home() {
-  return (
-    <main style={{ padding: 40 }}>
-      <h1>Bizneskok işleýär ✅</h1>
-      <p>Vercel deployment üstünlikli boldy.</p>
-    </main>
-  );
+{
+  "name": "frontend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
 }
